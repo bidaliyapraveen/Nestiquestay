@@ -110,9 +110,35 @@
         $('[aria-invalid]', form)?.focus();
         return;
       }
+      // Send in the background so the guest never waits on another site's page
+      e.preventDefault();
       const btn = $('button[type=submit]', form);
+      const label = btn.textContent;
+      const reset = () => { btn.disabled = false; btn.textContent = label; };
       btn.disabled = true;
       btn.textContent = 'Sending…';
+      const next = form.elements._next?.value || '/thank-you/';
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 20000);
+      fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+        method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: ctrl.signal,
+      }).then((r) => r.json().catch(() => ({}))).then((res) => {
+        clearTimeout(timer);
+        if (String(res.success) === 'true') { location.href = next; return; }
+        reset();
+        err.textContent = /activat/i.test(res.message || '')
+          ? 'Our booking inbox is being set up. Please email us your dates for now, or try again in a little while.'
+          : 'Your request could not be sent. Check your connection and try again.';
+      }).catch(() => {
+        clearTimeout(timer);
+        reset();
+        err.textContent = 'Your request could not be sent. Check your connection and try again.';
+      });
+    });
+    // Coming back to the page should never leave the button stuck
+    window.addEventListener('pageshow', () => {
+      const btn = $('button[type=submit]', form);
+      if (btn && btn.disabled) { btn.disabled = false; btn.textContent = 'Send request'; }
     });
   });
 
