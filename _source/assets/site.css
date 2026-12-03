@@ -616,3 +616,8 @@ h1, h2, h3 { font-variation-settings: "opsz" 96, "wdth" 100; letter-spacing: -0.
   .city-tabs button { flex: 1 1 auto; justify-content: center; white-space: nowrap; font-size: 13px; padding: 9px 8px; }
   .city-tabs button span { display: none; }
 }
+
+/* v11: logo lockup — STAY set under Nestique, spread to its full width */
+.mark { display: inline-flex; flex-direction: column; align-items: stretch; line-height: 1; flex: 0 0 auto; width: max-content; align-self: center; }
+.mark-main { display: block; }
+.mark-sub { display: flex; justify-content: space-between; font-size: 10px; font-weight: 600; letter-spacing: 0; margin-top: 4px; padding: 0 1px; color: var(--jade); }
