@@ -60,7 +60,7 @@ const faqs = [
 
 const nav = (page) => `
 <header class="top">
-  <a class="mark" href="/" aria-label="Nestique home">Nestique</a>
+  <a class="mark" href="/" aria-label="Nestiquestay home">Nestiquestay</a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
   <nav id="site-nav" aria-label="Main">
     <div class="nav-links">
