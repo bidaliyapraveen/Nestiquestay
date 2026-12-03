@@ -440,15 +440,15 @@ write('contact/index.html', layout({
 
 // ---------- Thank you ----------
 write('thank-you/index.html', layout({
-  title: 'Request sent | Nestique',
+  title: 'Successfully sent | Nestique',
   description: 'Your request has been sent to Nestique.',
   page: 'thanks',
   canonical: '/thank-you/',
   body: `
 <section class="hero thanks">
-  <h1>Request sent. We'll reply by email soon.</h1>
+  <h1>Successfully sent. We'll call you shortly.</h1>
   <div class="hero-foot">
-    <p>We usually reply within a day with the total for your dates and availability. If you don't see our reply, check your spam folder or write to <a href="mailto:${esc(data.email)}">${esc(data.email)}</a>.</p>
+    <p>We've got your request and will call you on the number you gave us to confirm your dates and the total. Need to add something? Write to <a href="mailto:${esc(data.email)}">${esc(data.email)}</a>.</p>
     <a class="btn" href="/#stays">Back to the stays</a>
   </div>
 </section>`,
