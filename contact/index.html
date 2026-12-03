@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Nestique | Booking requests and questions</title>
+<meta name="description" content="Send Nestique a booking request or a question about any of our stays.">
+<link rel="canonical" href="https://nestiquestay.com/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nestique">
+<meta property="og:title" content="Contact Nestique | Booking requests and questions">
+<meta property="og:description" content="Send Nestique a booking request or a question about any of our stays.">
+<meta property="og:url" content="https://nestiquestay.com/contact/">
+
+<meta name="theme-color" content="#173a35">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=9a07e92c">
+
+<script src="/assets/site.js?v=09b330d8" defer></script>
+</head>
+<body class="p-contact">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="mark" href="/" aria-label="Nestique home">Nestique</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <div class="nav-links">
+      <a href="/#stays">Stays</a>
+      <a href="/#booking">How to book</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/contact/" aria-current="page">Contact</a>
+    </div>
+    <a class="btn-sm" href="/contact/">Request to book</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="contact">
+  <div class="contact-intro">
+    <h1>Send us a booking request.</h1>
+    <p>Choose a home, add your dates and we'll reply with the total and availability. For anything else, write to <a href="mailto:thenestiquerishikesh@gmail.com">thenestiquerishikesh@gmail.com</a>.</p>
+  </div>
+  <form class="book-form contact-form" name="contact" method="POST" action="https://formsubmit.co/thenestiquerishikesh@gmail.com" novalidate>
+    <input type="hidden" name="_subject" value="New enquiry from the Nestique website">
+    <p class="hp" aria-hidden="true"><label><span class="lt">Leave this empty </span><input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_cc" value="praveen.bhardwaj43@gmail.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://nestiquestay.com/thank-you/">
+    <label><span class="lt">Your name</span><input type="text" name="name" autocomplete="name" required></label>
+    <label><span class="lt">Email</span><input type="email" name="email" autocomplete="email" required></label>
+    <label><span class="lt">Phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required minlength="10" pattern="[+0-9 ()-]{10,}"></label>
+    <label><span class="lt">Which home?</span>
+      <select name="stay">
+        <option value="Not sure yet">Not sure yet, help me choose</option>
+        <optgroup label="Rishikesh"><option>Cozy Tapovan (Rishikesh)</option><option>Tapovan Tranquil (Rishikesh)</option><option>The Spacious (Rishikesh)</option><option>The Ganga Serenity (Rishikesh)</option></optgroup><optgroup label="Dehradun"><option>The Doon Square Suites (Dehradun)</option><option>Doon Vista Studio (Dehradun)</option></optgroup><optgroup label="Pauri Garhwal"><option>The Prakashdeep Villa (Pauri Garhwal)</option><option>The Amelie Villa (Pauri Garhwal)</option></optgroup>
+      </select>
+    </label>
+    <div class="dates">
+      <label><span class="lt">Check-in <span class="opt">(optional)</span></span><input type="date" name="checkin"></label>
+      <label><span class="lt">Check-out <span class="opt">(optional)</span></span><input type="date" name="checkout"></label>
+    </div>
+    <p class="nights" aria-live="polite"></p>
+    <label><span class="lt">Guests <span class="opt">(optional)</span></span><input type="number" name="guests" min="1" max="30" inputmode="numeric"></label>
+    <label><span class="lt">Your message</span><textarea name="message" rows="5" required></textarea></label>
+    <p class="form-error" role="alert"></p>
+    <button class="btn btn-full" type="submit">Send request</button>
+  </form>
+</section>
+</main>
+<footer class="foot">
+  <p class="foot-big">Questions about a stay? <a href="mailto:thenestiquerishikesh@gmail.com">thenestiquerishikesh@gmail.com</a></p>
+  <div class="foot-row">
+    <nav aria-label="Stays">
+      <a href="/stays/cozy-tapovan/">Cozy Tapovan</a><a href="/stays/tapovan-tranquil/">Tapovan Tranquil</a><a href="/stays/the-spacious/">The Spacious</a><a href="/stays/the-ganga-serenity/">The Ganga Serenity</a><a href="/stays/the-doon-square-suites/">The Doon Square Suites</a><a href="/stays/doon-vista-studio/">Doon Vista Studio</a><a href="/stays/the-prakashdeep-villa/">The Prakashdeep Villa</a><a href="/stays/the-amelie-villa/">The Amelie Villa</a>
+    </nav>
+    <p class="foot-small">© 2026 Nestique. Homes in Rishikesh, Dehradun and Pauri Garhwal.</p>
+  </div>
+</footer>
+</body>
+</html>

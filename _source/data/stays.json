@@ -1,0 +1,1743 @@
+{
+  "brand": "Nestique",
+  "email": "thenestiquerishikesh@gmail.com",
+  "phone": "",
+  "cities": [
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "line": "Homes a short walk from the Ganga, in Tapovan and along the river road."
+    },
+    {
+      "id": "dehradun",
+      "name": "Dehradun",
+      "line": "Flats at Doon Square, for slower weeks in the valley."
+    },
+    {
+      "id": "pauri-garhwal",
+      "name": "Pauri Garhwal",
+      "line": "A farm stay and a villa in quiet Himalayan villages."
+    }
+  ],
+  "stays": [
+    {
+      "slug": "cozy-tapovan",
+      "name": "Cozy Tapovan",
+      "city": "rishikesh",
+      "area": "Tapovan Vatika, Tapovan",
+      "unit": "C2",
+      "type": "1BHK apartment",
+      "summary": "A warm, plant-filled flat in Tapovan with a curtained living nook, a reading corner and a lit-up balcony.",
+      "description": "Cozy Tapovan is set up for slow mornings: soft light, plenty of plants, a kitchen you can actually cook in and a living room made for doing nothing. There's a canopy reading nook, a bedroom with full-length windows and a balcony strung with fairy lights for the evenings. Tapovan's cafés and yoga schools are close by.",
+      "guests": null,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "price": null,
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "Free parking",
+        "Dedicated workspace",
+        "Private balcony",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Scenic views",
+          [
+            "Mountain view"
+          ]
+        ],
+        [
+          "Bathroom",
+          [
+            "Bath",
+            "Hairdryer",
+            "Cleaning products",
+            "Shampoo",
+            "Body soap",
+            "Bidet",
+            "Shower gel",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Iron",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm",
+            "Fire extinguisher",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Patio or balcony",
+            "Outdoor dining area"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Lift, at least 132 cm deep with an 81 cm doorway",
+            "Free parking on premises",
+            "Gated community"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Smoking allowed",
+            "Long-term stays of 28 days or more"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Washing machine",
+        "Tumble dryer",
+        "Heating"
+      ],
+      "mapQuery": "Tapovan, Rishikesh",
+      "images": [
+        "photos/cozy-tapovan/bedroom.jpg",
+        "photos/cozy-tapovan/living-nook.jpg",
+        "photos/cozy-tapovan/balcony-night.jpg",
+        "photos/cozy-tapovan/kitchen.jpg",
+        "photos/cozy-tapovan/bathroom.jpg",
+        "photos/cozy-tapovan/reading-nook.jpg",
+        "photos/cozy-tapovan/bedroom-2.jpg",
+        "photos/cozy-tapovan/bedroom-wide.jpg",
+        "photos/cozy-tapovan/bedroom-night.jpg",
+        "photos/cozy-tapovan/bedroom-towels.jpg",
+        "photos/cozy-tapovan/hallway.jpg",
+        "photos/cozy-tapovan/living-room.jpg",
+        "photos/cozy-tapovan/living-room-3.jpg",
+        "photos/cozy-tapovan/living-room-2.jpg",
+        "photos/cozy-tapovan/living-sofa.jpg",
+        "photos/cozy-tapovan/living-plant.jpg",
+        "photos/cozy-tapovan/tv-wall.jpg",
+        "photos/cozy-tapovan/art-wall.jpg",
+        "photos/cozy-tapovan/nook-cushions.jpg",
+        "photos/cozy-tapovan/kitchen-2.jpg",
+        "photos/cozy-tapovan/crockery.jpg",
+        "photos/cozy-tapovan/building-night.jpg",
+        "photos/cozy-tapovan/ganga-temple.jpg",
+        "photos/cozy-tapovan/society-gate.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with string lights over the headboard and tall windows",
+        "Curtained living nook with sofa, floor lamp and pouf",
+        "Balcony at night with a sofa, jute rug and fairy lights",
+        "Kitchen with wood cabinets, induction cooktop, kettle and chimney",
+        "Bathroom with marble tiles, backlit mirror and water heater",
+        "Canopy reading nook with cushions and fairy lights",
+        "Bedroom with wardrobe, sofa and TV, looking through to the living nook",
+        "Bedroom with TV unit, sofa, air conditioning and full-length windows",
+        "Bedroom at night with cove lighting and wardrobe",
+        "Bed made up with fresh towels, sofa and TV",
+        "Hallway to the bedroom and bathroom",
+        "Living room with sofa, gallery wall and wall clock",
+        "L-shaped sofa with yellow cushions, gallery wall and mirror",
+        "Living room with sofa, ottoman and art",
+        "Sofa with cushions and coffee table behind sheer curtains",
+        "Living nook with lamp and palm",
+        "TV wall with shelves above the sofa",
+        "Gallery wall with framed prints and a wall clock",
+        "Cushions in the reading nook",
+        "Kitchen counter and cabinets",
+        "Crockery: bowls, glasses and mugs",
+        "The building at night",
+        "The Ganga in Rishikesh at sunset",
+        "Entrance gate of Deecon Valley society"
+      ],
+      "imageCats": [
+        "Bedroom",
+        "Living room",
+        "Balcony",
+        "Kitchen",
+        "Bathroom",
+        "Reading nook",
+        "Bedroom",
+        "Bedroom",
+        "Bedroom",
+        "Bedroom",
+        "Bedroom",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Reading nook",
+        "Kitchen",
+        "Kitchen",
+        "Building and area",
+        "Building and area",
+        "Building and area"
+      ],
+      "photoCategories": [
+        "Bedroom",
+        "Living room",
+        "Reading nook",
+        "Kitchen",
+        "Bathroom",
+        "Balcony",
+        "Building and area"
+      ],
+      "livingRooms": 1
+    },
+    {
+      "slug": "tapovan-tranquil",
+      "name": "Tapovan Tranquil",
+      "tagline": "Kitchen, free parking, AC and Wi-Fi",
+      "city": "rishikesh",
+      "area": "Deecon Valley, Tapovan",
+      "unit": "C3",
+      "type": "1BHK apartment",
+      "summary": "A cozy, serene flat in the hills of Tapovan, close to the area's popular spots.",
+      "description": "Your family will be close to everything when you stay at this centrally located place. Welcome to Tapovan Tranquil by Nestique, a cozy and serene hideaway in the hills of Tapovan, near Deecon Valley Society. Designed for travellers who want comfort, calm and a touch of nature, this charming flat balances peaceful surroundings with easy access to Tapovan's popular spots.",
+      "guests": null,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "price": null,
+      "highlights": [
+        [
+          "In Tapovan's hills",
+          "A short walk to Real Challenge Adventures, with Shri Sachcha Akhileshwar Mahadev Temple nearby."
+        ],
+        [
+          "Kitchen and free parking included",
+          "A kitchen and free parking at a cozy hill flat with AC and Wi-Fi."
+        ],
+        [
+          "Clean space and a welcoming host",
+          "Guests highlight the clean, comfortable space and a friendly, helpful host."
+        ]
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "Free parking",
+        "Dedicated workspace",
+        "Private balcony",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Scenic views",
+          [
+            "Mountain view"
+          ]
+        ],
+        [
+          "Bathroom",
+          [
+            "Bath",
+            "Hairdryer",
+            "Cleaning products",
+            "Shampoo",
+            "Body soap",
+            "Bidet",
+            "Shower gel",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Iron",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm",
+            "Fire extinguisher",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Patio or balcony",
+            "Outdoor dining area"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Lift, at least 132 cm deep with an 81 cm doorway",
+            "Free parking on premises",
+            "Gated community"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Smoking allowed",
+            "Long-term stays of 28 days or more"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Washing machine",
+        "Tumble dryer",
+        "Heating"
+      ],
+      "mapQuery": "Deecon Valley, Tapovan, Rishikesh",
+      "images": [
+        "photos/tapovan-tranquil/bedroom.jpg",
+        "photos/tapovan-tranquil/living-room.jpg",
+        "photos/tapovan-tranquil/balcony-night.jpg",
+        "photos/tapovan-tranquil/kitchen.jpg",
+        "photos/tapovan-tranquil/bathroom.jpg",
+        "photos/tapovan-tranquil/living-candles.jpg",
+        "photos/tapovan-tranquil/sofa-corner.jpg",
+        "photos/tapovan-tranquil/tv-wall.jpg",
+        "photos/tapovan-tranquil/tv-wall-2.jpg",
+        "photos/tapovan-tranquil/art-wall.jpg",
+        "photos/tapovan-tranquil/bathroom-vanity.jpg",
+        "photos/tapovan-tranquil/bathroom-basin.jpg",
+        "photos/tapovan-tranquil/building-night.jpg",
+        "photos/tapovan-tranquil/society-gate.jpg",
+        "photos/tapovan-tranquil/ganga-sunset.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with a double bed, wall art and a door to the balcony",
+        "Living room with sofa, art wall, plants and warm cove lighting",
+        "Balcony at night with a lounge chair and string lights",
+        "Kitchen with wood cabinets, induction cooktop, kettle and chimney",
+        "Bathroom with marble tiles, lit mirror, water heater and shower area",
+        "Sofa and ottoman with candles in the living room",
+        "Sofa corner with cushions, plants and an easel",
+        "TV wall with air conditioning and a door to the living room",
+        "Sofa and TV unit with shelves",
+        "Gallery wall with framed prints and a wall clock",
+        "Bathroom shelf with candle and plant",
+        "Wash basin with backlit mirror and towel rail",
+        "The building at night",
+        "Entrance gate of Deecon Valley society",
+        "The Ganga at sunset in Rishikesh"
+      ],
+      "imageCats": [
+        "Bedroom",
+        "Living room",
+        "Balcony",
+        "Kitchen",
+        "Bathroom",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Bathroom",
+        "Bathroom",
+        "Building and area",
+        "Building and area",
+        "Building and area"
+      ],
+      "photoCategories": [
+        "Bedroom",
+        "Living room",
+        "Kitchen",
+        "Bathroom",
+        "Balcony",
+        "Building and area"
+      ],
+      "oldSlugs": [
+        "tranquil"
+      ],
+      "livingRooms": 1
+    },
+    {
+      "slug": "the-spacious",
+      "oldSlugs": [
+        "serenity"
+      ],
+      "name": "The Spacious",
+      "tagline": "2 bedrooms, mountain views and free parking",
+      "city": "rishikesh",
+      "area": "35 The Ganges",
+      "unit": "C5",
+      "type": "2BHK apartment",
+      "summary": "A 2BHK with mountain views from the balcony, close to local cafés, shops and the Ganga.",
+      "description": "Our 2BHK apartment offers beautiful mountain views right from the balcony, creating the perfect setting for a relaxing getaway.",
+      "descriptionTitle": "What makes it a good place to stay",
+      "descriptionList": [
+        "Two comfortable bedrooms with cozy beds",
+        "A spacious living area to relax and unwind",
+        "High-speed Wi-Fi, good for work or streaming",
+        "Air-conditioned rooms for warm days",
+        "Close to local cafés, shops and the Ganga",
+        "A safe, quiet and serene neighbourhood",
+        "Two Ganga ghats nearby"
+      ],
+      "sleep": [
+        [
+          "Bedroom 1",
+          "1 king bed"
+        ],
+        [
+          "Bedroom 2",
+          "1 king bed"
+        ]
+      ],
+      "guests": null,
+      "bedrooms": 2,
+      "beds": 2,
+      "baths": 2,
+      "price": null,
+      "rating": {
+        "score": 4.69,
+        "count": 32,
+        "categories": [
+          [
+            "Cleanliness",
+            4.6
+          ],
+          [
+            "Accuracy",
+            4.7
+          ],
+          [
+            "Check-in",
+            4.8
+          ],
+          [
+            "Communication",
+            4.8
+          ],
+          [
+            "Location",
+            4.5
+          ],
+          [
+            "Value",
+            4.4
+          ]
+        ]
+      },
+      "highlights": [
+        [
+          "Balcony with mountain views",
+          "Mountain views from the balcony, a kitchen for cooking and a patio to unwind."
+        ],
+        [
+          "Comfortable and easy to settle in",
+          "Guests highlight the spacious, comfortable layout and easy self check-in with a lockbox."
+        ]
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "Free parking",
+        "Dedicated workspace",
+        "Self check-in",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Cleaning products",
+            "Body soap",
+            "Bidet",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Bed linen",
+            "Extra pillows and blankets",
+            "Room-darkening blinds",
+            "Safe",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "Ethernet connection",
+            "TV",
+            "Books and reading material",
+            "Cinema"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning",
+            "Ceiling fan"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Exterior security cameras in common areas such as the main entrance and outside the building, for security only",
+            "Smoke alarm",
+            "Carbon monoxide alarm",
+            "Fire extinguisher",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge",
+            "Cooking basics: pots and pans, oil, salt and pepper",
+            "Crockery and cutlery",
+            "Mini fridge",
+            "Freezer",
+            "Dishwasher",
+            "Cooker",
+            "Kettle",
+            "Wine glasses",
+            "Blender",
+            "Rice cooker",
+            "Barbecue utensils"
+          ]
+        ],
+        [
+          "Location features",
+          [
+            "Lake access"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Free parking on premises"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Self check-in",
+            "Lockbox"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Washing machine"
+      ],
+      "mapQuery": "35 The Ganges, Rishikesh",
+      "images": [
+        "photos/the-spacious/bedroom-mountain-view.jpg",
+        "photos/the-spacious/living-room-bright.jpg",
+        "photos/the-spacious/balcony-view.jpg",
+        "photos/the-spacious/kitchen.jpg",
+        "photos/the-spacious/bathroom.jpg",
+        "photos/the-spacious/bedroom-towels.jpg",
+        "photos/the-spacious/bedroom-wardrobe.jpg",
+        "photos/the-spacious/bedroom-2.jpg",
+        "photos/the-spacious/bedroom-2-wardrobe.jpg",
+        "photos/the-spacious/living-room.jpg",
+        "photos/the-spacious/two-bedrooms.jpg",
+        "photos/the-spacious/living-sofas.jpg",
+        "photos/the-spacious/living-kitchen.jpg",
+        "photos/the-spacious/canopy-nook.jpg",
+        "photos/the-spacious/kitchen-2.jpg",
+        "photos/the-spacious/bathroom-2.jpg",
+        "photos/the-spacious/bathroom-3.jpg",
+        "photos/the-spacious/balcony-monsoon.jpg",
+        "photos/the-spacious/balcony-sky.jpg",
+        "photos/the-spacious/balcony-sunrise.jpg",
+        "photos/the-spacious/building-night.jpg",
+        "photos/the-spacious/parking.jpg",
+        "photos/the-spacious/corridor.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with floor-to-ceiling windows looking out to the mountains",
+        "Living room with sofas, TV wall and open kitchen beyond",
+        "Balcony with glass railing and a view of the hills",
+        "Kitchen with glass-front cabinets, chimney, kettle and double-door fridge",
+        "Bathroom with walk-in shower, water heater and wall-hung toilet",
+        "Bedroom made up with fresh towels and a mountain view",
+        "Bedroom with wardrobe, plant and wall art",
+        "Second bedroom with butterfly painting and balcony door",
+        "Second bedroom with wardrobe and a view into the living room",
+        "Living room with two sofas, pendant lights, TV unit and tree painting",
+        "The two bedrooms side by side",
+        "Sofas and coffee table under pendant lights",
+        "Living room opening onto the kitchen",
+        "Canopy nook with fairy lights, cushions and candles",
+        "U-shaped kitchen with induction cooktop and pressure cooker",
+        "Bathroom with vessel basin and long mirror",
+        "Second bathroom with basin, mirror and water heater",
+        "Clouds over the hills from the balcony in the monsoon",
+        "Blue-sky view of the hills from the balcony",
+        "Sunrise over the hills from the balcony",
+        "The 35 The Ganges building at night",
+        "Covered parking in the building",
+        "Building corridor leading to the lift"
+      ],
+      "imageCats": [
+        "Bedrooms",
+        "Living room",
+        "Balcony and views",
+        "Kitchen",
+        "Bathrooms",
+        "Bedrooms",
+        "Bedrooms",
+        "Bedrooms",
+        "Bedrooms",
+        "Living room",
+        "Bedrooms",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Kitchen",
+        "Bathrooms",
+        "Bathrooms",
+        "Balcony and views",
+        "Balcony and views",
+        "Balcony and views",
+        "Building and parking",
+        "Building and parking",
+        "Building and parking"
+      ],
+      "photoCategories": [
+        "Bedrooms",
+        "Living room",
+        "Kitchen",
+        "Bathrooms",
+        "Balcony and views",
+        "Building and parking"
+      ]
+    },
+    {
+      "slug": "the-ganga-serenity",
+      "oldSlugs": [
+        "rishikesh-3bhk"
+      ],
+      "name": "The Ganga Serenity",
+      "tagline": "Balcony views, Wi-Fi and AC, near the Ganga",
+      "city": "rishikesh",
+      "area": "85 The Ganges",
+      "unit": "1BHK",
+      "type": "1BHK apartment",
+      "summary": "A 1BHK with beautiful views from the balcony, close to local cafés, shops and the Ganga.",
+      "description": "Our 1BHK apartment offers beautiful views right from the balcony, creating the perfect setting for a relaxing getaway.",
+      "descriptionTitle": "What makes it a good place to stay",
+      "descriptionList": [
+        "A comfortable bedroom with a cozy bed",
+        "A spacious living area to relax and unwind",
+        "High-speed Wi-Fi, good for work or streaming",
+        "Air-conditioned rooms for warm days",
+        "Close to local cafés, shops and the Ganga",
+        "A safe, quiet and serene neighbourhood",
+        "Two Ganga ghats nearby"
+      ],
+      "guests": null,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "livingRooms": 1,
+      "price": null,
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "TV",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Hairdryer",
+            "Shampoo",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Iron"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "CCTV cameras in the building's common areas and entrance only. There are no cameras inside the apartment or in any private guest area."
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge",
+            "Cooking basics: pots and pans, oil, salt and pepper"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Washing machine",
+        "Tumble dryer",
+        "Smoke alarm",
+        "Carbon monoxide alarm",
+        "Heating"
+      ],
+      "mapQuery": "85 The Ganges, Rishikesh",
+      "images": [
+        "photos/the-ganga-serenity/bedroom.jpg",
+        "photos/the-ganga-serenity/living-room.jpg",
+        "photos/the-ganga-serenity/balcony-view.jpg",
+        "photos/the-ganga-serenity/kitchen.jpg",
+        "photos/the-ganga-serenity/bathroom.jpg",
+        "photos/the-ganga-serenity/living-sofas.jpg",
+        "photos/the-ganga-serenity/living-bedroom-door.jpg",
+        "photos/the-ganga-serenity/kitchen-2.jpg",
+        "photos/the-ganga-serenity/kitchen-essentials.jpg",
+        "photos/the-ganga-serenity/bathroom-basin.jpg",
+        "photos/the-ganga-serenity/bathroom-2.jpg",
+        "photos/the-ganga-serenity/balcony-cloudy.jpg",
+        "photos/the-ganga-serenity/ganga-sunrise.jpg",
+        "photos/the-ganga-serenity/building-night.jpg",
+        "photos/the-ganga-serenity/corridor.jpg",
+        "photos/the-ganga-serenity/stairs.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with a king bed, lit wooden headboard shelves and wall sconces",
+        "Living room with sofas, chandelier, TV unit and wall clock",
+        "Balcony with glass railing and a view over Rishikesh to the hills",
+        "Kitchen with glass-front cabinets, gas hob, kettle and toaster",
+        "Bathroom with glass shower, vessel basin and fresh towels",
+        "Sofas with yellow cushions under a brass chandelier",
+        "Living room looking through to the bedroom",
+        "L-shaped kitchen with gas hob and induction cooktop",
+        "Toaster, kettle, glasses, mugs, bowls and plates",
+        "Vessel basin with mirror, hairdryer and water heater",
+        "Bathroom with hairdryer, basin and rolled towels",
+        "Balcony view on a cloudy day",
+        "Sunrise over the Ganga at a nearby ghat",
+        "85 The Ganges building at night",
+        "Corridor leading to the lift",
+        "Granite staircase in the building"
+      ],
+      "imageCats": [
+        "Bedroom",
+        "Living room",
+        "Balcony and views",
+        "Kitchen",
+        "Bathroom",
+        "Living room",
+        "Living room",
+        "Kitchen",
+        "Kitchen",
+        "Bathroom",
+        "Bathroom",
+        "Balcony and views",
+        "Balcony and views",
+        "Building",
+        "Building",
+        "Building"
+      ],
+      "photoCategories": [
+        "Bedroom",
+        "Living room",
+        "Kitchen",
+        "Bathroom",
+        "Balcony and views",
+        "Building"
+      ]
+    },
+    {
+      "slug": "the-doon-square-suites",
+      "oldSlugs": [
+        "doon-square-572"
+      ],
+      "name": "The Doon Square Suites",
+      "tagline": "Stay smart. Stay comfortable. Stay inspired.",
+      "city": "dehradun",
+      "area": "Doon Square, IT Park",
+      "unit": "572",
+      "type": "Studio apartment",
+      "summary": "A thoughtfully designed private studio in IT Park, where modern comfort meets easy convenience.",
+      "description": "Whether you're visiting Dehradun for business, a weekend escape or on your way to Mussoorie, you'll find a peaceful, stylish space that feels like home. Every detail is chosen for a clean, cozy and premium stay, with high-speed Wi-Fi, elegant interiors and all the essentials for a relaxing visit. You have the entire private studio to yourself.",
+      "descriptionTitle": "What you'll love",
+      "descriptionList": [
+        "Private balcony with fresh air",
+        "Dedicated workspace",
+        "Fully equipped kitchen",
+        "Smart TV",
+        "High-speed Wi-Fi",
+        "Air-conditioned studio",
+        "Contactless self check-in with a lockbox",
+        "Professionally cleaned before every stay"
+      ],
+      "perfectFor": [
+        "Couples",
+        "Business travellers",
+        "Remote work and workcations",
+        "Weekend getaways",
+        "Solo travellers"
+      ],
+      "nearby": [
+        [
+          "Mussoorie",
+          "A scenic hill drive away"
+        ],
+        [
+          "Rajpur Road",
+          "Cafés, restaurants and shopping"
+        ],
+        [
+          "IT Park",
+          "Just minutes away"
+        ],
+        [
+          "Sahastradhara",
+          ""
+        ],
+        [
+          "Pacific Mall and Clock Tower",
+          ""
+        ]
+      ],
+      "guests": null,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "price": null,
+      "highlights": [
+        [
+          "In Dehradun's IT Park area",
+          "Rajpur Road and local sights are a short drive away."
+        ],
+        [
+          "Private balcony",
+          "A little outdoor space right off the studio."
+        ],
+        [
+          "Responsive, welcoming host",
+          "Several guests praise the friendly, helpful replies and responsive support during their stay."
+        ]
+      ],
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "Dedicated workspace",
+        "Private balcony",
+        "Self check-in",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Hairdryer",
+            "Cleaning products",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Hangers",
+            "Iron",
+            "Clothes storage: wardrobe"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Family",
+          [
+            "High chair"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Exterior CCTV cameras in the building's common areas, for security only",
+            "Smoke alarm",
+            "Fire extinguisher",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Voltas refrigerator",
+            "Cooking basics: pots and pans, oil, salt and pepper",
+            "Crockery and cutlery",
+            "Mini fridge",
+            "Electric cooker",
+            "Kettle",
+            "Dining table",
+            "Coffee"
+          ]
+        ],
+        [
+          "Location features",
+          [
+            "Private entrance",
+            "Launderette nearby"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Outdoor dining area"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Lift, at least 132 cm deep with an 81 cm doorway",
+            "Paid parking on premises",
+            "Gated community"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Long-term stays of 28 days or more",
+            "Self check-in",
+            "Lockbox",
+            "Housekeeping available 3 hours a day, every day"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Washing machine",
+        "Tumble dryer",
+        "Essentials",
+        "Carbon monoxide alarm"
+      ],
+      "mapQuery": "IT Park, Dehradun",
+      "images": [
+        "photos/the-doon-square-suites/bedroom.jpg",
+        "photos/the-doon-square-suites/living-room.jpg",
+        "photos/the-doon-square-suites/workspace.jpg",
+        "photos/the-doon-square-suites/kitchen.jpg",
+        "photos/the-doon-square-suites/bathroom.jpg",
+        "photos/the-doon-square-suites/bedroom-tv.jpg",
+        "photos/the-doon-square-suites/tea-station.jpg",
+        "photos/the-doon-square-suites/canopy-nook.jpg",
+        "photos/the-doon-square-suites/living-corner.jpg",
+        "photos/the-doon-square-suites/building-night.jpg",
+        "photos/the-doon-square-suites/lobby.jpg",
+        "photos/the-doon-square-suites/lift-lobby.jpg",
+        "photos/the-doon-square-suites/restaurant.jpg",
+        "photos/the-doon-square-suites/corridor.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with king bed, desk, cove lighting and floor-length curtains",
+        "Living area with green sofas, canopy nook and folk-art prints",
+        "Desk with office chair, TV and tea station",
+        "Wood kitchen with induction cooktop, sink and chimney",
+        "Bathroom with backlit mirror, vessel basin, hairdryer and water heater",
+        "Bed, desk and TV wall with air conditioning",
+        "Tea station with kettle, mugs and wall art",
+        "Canopy reading nook with fairy lights and folk-art prints",
+        "Green sofa, floor lamp and wood-slat wall",
+        "The Doon Square building lit up at night",
+        "Double-height lobby with reception and lounge seating",
+        "Lift lobby",
+        "Restaurant in the building",
+        "Corridor to the apartment"
+      ],
+      "imageCats": [
+        "Bedroom and workspace",
+        "Living area",
+        "Bedroom and workspace",
+        "Kitchen",
+        "Bathroom",
+        "Bedroom and workspace",
+        "Bedroom and workspace",
+        "Living area",
+        "Living area",
+        "Building and amenities",
+        "Building and amenities",
+        "Building and amenities",
+        "Building and amenities",
+        "Building and amenities"
+      ],
+      "photoCategories": [
+        "Bedroom and workspace",
+        "Living area",
+        "Kitchen",
+        "Bathroom",
+        "Building and amenities"
+      ]
+    },
+    {
+      "slug": "doon-vista-studio",
+      "oldSlugs": [
+        "doon-square-531"
+      ],
+      "name": "Doon Vista Studio",
+      "tagline": "Mountain view, parking and Wi-Fi",
+      "city": "dehradun",
+      "area": "Doon Square, IT Park",
+      "unit": "531",
+      "type": "Studio apartment",
+      "summary": "A stylish studio with mountain views and a private balcony, a minute's walk from IT Park.",
+      "description": "Enjoy a stylish experience at this centrally located studio. The bedroom opens onto a private balcony with mountain views, and there's a dedicated workspace, air conditioning and a kitchen where you can cook your own meals. IT Park is about a one-minute walk away, with Dehradun's cafés and sights a short drive from here.",
+      "guests": 3,
+      "bedrooms": 1,
+      "beds": 1,
+      "baths": 1,
+      "price": null,
+      "rating": {
+        "score": 4.82,
+        "count": 11,
+        "categories": [
+          [
+            "Cleanliness",
+            4.9
+          ],
+          [
+            "Accuracy",
+            4.9
+          ],
+          [
+            "Check-in",
+            5.0
+          ],
+          [
+            "Communication",
+            4.9
+          ],
+          [
+            "Location",
+            4.8
+          ],
+          [
+            "Value",
+            4.9
+          ]
+        ]
+      },
+      "host": {
+        "name": "Poonam",
+        "years": 5
+      },
+      "highlights": [
+        [
+          "In IT Park",
+          "IT Park is about a 1-minute walk away, with Dehradun's cafés and sights a drive from here."
+        ],
+        [
+          "Private balcony",
+          "Step out for fresh air and mountain views, with seating for two."
+        ],
+        [
+          "Helpful, responsive host",
+          "Recent guests often mention how helpful and responsive the hosting is."
+        ]
+      ],
+      "amenities": [
+        "Mountain view",
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "Dedicated workspace",
+        "Private balcony",
+        "Paid parking",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Scenic views",
+          [
+            "Mountain view"
+          ]
+        ],
+        [
+          "Bathroom",
+          [
+            "Bath",
+            "Hairdryer",
+            "Cleaning products",
+            "Shampoo",
+            "Body soap",
+            "Bidet",
+            "Shower gel",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Iron",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm",
+            "Fire extinguisher",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Patio or balcony",
+            "Outdoor dining area"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Lift, at least 132 cm deep with an 81 cm doorway",
+            "Paid parking on premises",
+            "Gated community"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Smoking allowed",
+            "Long-term stays of 28 days or more"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Washing machine",
+        "Tumble dryer",
+        "Heating"
+      ],
+      "checkin": "After 1:00 pm",
+      "checkout": "Before 10:00 am",
+      "availability": [
+        "1 to 365 night stays",
+        "Same-day bookings possible"
+      ],
+      "rules": [
+        [
+          "Up to 3 overnight guests",
+          ""
+        ],
+        [
+          "Pets allowed",
+          "1 maximum"
+        ],
+        [
+          "Smoking is allowed",
+          "Including vaping and e-cigarettes"
+        ],
+        [
+          "Lock up at checkout",
+          ""
+        ]
+      ],
+      "extraRules": [
+        [
+          "Society guest policy",
+          "As per the society's rules and security guidelines, accommodation for foreign nationals is not permitted at the property. We appreciate your understanding; this policy is in place for the safety and security of all residents and guests."
+        ]
+      ],
+      "mapQuery": "IT Park, Dehradun",
+      "images": [
+        "photos/doon-vista-studio/bedroom-mountain-view.jpg",
+        "photos/doon-vista-studio/studio-living.jpg",
+        "photos/doon-vista-studio/balcony-night.jpg",
+        "photos/doon-vista-studio/kitchen.jpg",
+        "photos/doon-vista-studio/bathroom-shower.jpg",
+        "photos/doon-vista-studio/bedroom-balcony.jpg",
+        "photos/doon-vista-studio/bedroom-day.jpg",
+        "photos/doon-vista-studio/bedroom-sofa.jpg",
+        "photos/doon-vista-studio/studio-desk.jpg",
+        "photos/doon-vista-studio/sofa-corner.jpg",
+        "photos/doon-vista-studio/art-wall.jpg",
+        "photos/doon-vista-studio/tea-tray.jpg",
+        "photos/doon-vista-studio/bathroom.jpg",
+        "photos/doon-vista-studio/balcony-day.jpg",
+        "photos/doon-vista-studio/balcony-evening.jpg",
+        "photos/doon-vista-studio/lobby.jpg"
+      ],
+      "imageAlts": [
+        "Bedroom with upholstered bed and a balcony door looking out to the hills",
+        "Studio with TV wall, desk, sofa seating and entrance",
+        "Balcony at night with wicker chairs, mountains and city lights",
+        "Kitchen counter with induction cooktop and chimney, looking into the studio",
+        "Bathroom with lit mirror, vessel basin and glass shower",
+        "Bedroom in daylight with the balcony seating outside",
+        "Bed with yellow cushions and the balcony beyond",
+        "Bedroom with the sofa bed and floral wallpaper",
+        "Desk, TV and wardrobe with the kitchen behind",
+        "Sofa corner with yellow cushions and artwork",
+        "Art wall leading to the bedroom",
+        "Tea and coffee tray with kettle and mugs",
+        "Bathroom with basin, hairdryer, water heater and toilet",
+        "Balcony seating with a view of the hills",
+        "Balcony in the evening with plants and wicker chairs",
+        "Building lobby with lifts"
+      ],
+      "imageCats": [
+        "Bedroom",
+        "Living and workspace",
+        "Balcony and views",
+        "Kitchen",
+        "Bathroom",
+        "Bedroom",
+        "Bedroom",
+        "Bedroom",
+        "Living and workspace",
+        "Living and workspace",
+        "Living and workspace",
+        "Kitchen",
+        "Bathroom",
+        "Balcony and views",
+        "Balcony and views",
+        "Building"
+      ],
+      "photoCategories": [
+        "Bedroom",
+        "Living and workspace",
+        "Kitchen",
+        "Bathroom",
+        "Balcony and views",
+        "Building"
+      ]
+    },
+    {
+      "slug": "the-prakashdeep-villa",
+      "oldSlugs": [
+        "gurgaon-1bhk"
+      ],
+      "name": "The Prakashdeep Villa",
+      "tagline": "Breakfast included, valley views and a fire pit",
+      "city": "pauri-garhwal",
+      "area": "Santudhar, near Satpuli",
+      "unit": "Villa",
+      "type": "3BHK villa",
+      "summary": "A peaceful villa in the Pauri Garhwal hills, with breakfast included and room for the whole family.",
+      "description": "Relax with the whole family at this peaceful place to stay in the Garhwal hills, close to the villages of Santudhar, Satpuli, Kirkhu and Patisain. Evenings are for the fire pit and the outdoor dining area, and breakfast is included, with a kitchen for your own meals too.",
+      "guests": "3–4 per room",
+      "bedrooms": 3,
+      "beds": null,
+      "baths": null,
+      "price": null,
+      "host": {
+        "name": "Prakash",
+        "years": 3
+      },
+      "highlights": [
+        [
+          "In the Pauri Garhwal hills",
+          "Near the villages of Santudhar, Satpuli, Kirkhu and Patisain in the Garhwal hills."
+        ],
+        [
+          "Fire pit with lake access",
+          "A fire pit for evenings outdoors, with lake access and an outdoor dining area."
+        ],
+        [
+          "Breakfast included, plus a kitchen",
+          "Breakfast is included, and there's a kitchen with crockery and cutlery for your own meals too."
+        ]
+      ],
+      "amenities": [
+        "Breakfast included",
+        "Wi-Fi",
+        "Kitchen",
+        "Free parking",
+        "Fire pit",
+        "Valley view",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Scenic views",
+          [
+            "Valley view"
+          ]
+        ],
+        [
+          "Bathroom",
+          [
+            "Hairdryer",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Washing machine",
+            "Tumble dryer",
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Room-darkening blinds",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV",
+            "Sound system",
+            "Books and reading material"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Lock on bedroom door",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi",
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Crockery and cutlery: plates, bowls, cups and other utensils",
+            "Dining table"
+          ]
+        ],
+        [
+          "Location features",
+          [
+            "Lake access: guests can get to a lake by a path"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Fire pit",
+            "Outdoor dining area"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Free parking on premises"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Breakfast included",
+            "Pets allowed (assistance animals always allowed)",
+            "Smoking allowed",
+            "Host greets you"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Air conditioning",
+        "Smoke alarm",
+        "Carbon monoxide alarm",
+        "Heating"
+      ],
+      "extraRules": [
+        [
+          "Room capacity",
+          "Each room can accommodate up to 3–4 guests. For groups of more than 4, an additional room is provided and the price changes accordingly."
+        ]
+      ],
+      "mapQuery": "Satpuli, Pauri Garhwal",
+      "images": [
+        "photos/the-prakashdeep-villa/terrace-view.jpg",
+        "photos/the-prakashdeep-villa/villa-porch.jpg",
+        "photos/the-prakashdeep-villa/living-room.jpg",
+        "photos/the-prakashdeep-villa/bedroom.jpg",
+        "photos/the-prakashdeep-villa/clouds-valley.jpg",
+        "photos/the-prakashdeep-villa/hills-green.jpg",
+        "photos/the-prakashdeep-villa/bedroom-2.jpg",
+        "photos/the-prakashdeep-villa/garhwali-thali.jpg",
+        "photos/the-prakashdeep-villa/hillside-village.jpg",
+        "photos/the-prakashdeep-villa/entrance-night.jpg",
+        "photos/the-prakashdeep-villa/porch-night.jpg",
+        "photos/the-prakashdeep-villa/name-board.jpg"
+      ],
+      "imageAlts": [
+        "Terrace seating with a view of the hillside village",
+        "The villa porch with plants and garden seating",
+        "Living room with a sectional sofa and glass coffee table",
+        "Bedroom with a king bed and a towel swan",
+        "Clouds rolling through the valley below the villa",
+        "Green trees and the hills around Satpuli",
+        "Bedroom with a yellow wall and a full-length mirror",
+        "A Garhwali thali",
+        "Terraced hillside village across the valley",
+        "The front door lit up in the evening",
+        "The porch arch at night",
+        "The Prakash Deep Villa name board"
+      ],
+      "imageCats": [
+        "Terrace and views",
+        "The villa",
+        "Living room",
+        "Bedrooms",
+        "Terrace and views",
+        "Terrace and views",
+        "Bedrooms",
+        "Food",
+        "Terrace and views",
+        "The villa",
+        "The villa",
+        "The villa"
+      ],
+      "photoCategories": [
+        "Terrace and views",
+        "The villa",
+        "Living room",
+        "Bedrooms",
+        "Food"
+      ],
+      "mapUrl": "https://share.google/VKnraqWpkBVXUPMrX"
+    },
+    {
+      "slug": "the-amelie-villa",
+      "name": "The Amelie Villa",
+      "tagline": "A farm stay in a peaceful Himalayan village",
+      "city": "pauri-garhwal",
+      "area": "Isoti village",
+      "unit": "Villa",
+      "type": "3BHK farm stay",
+      "summary": "A 3BHK farm stay in Isoti village, with a huge terrace, a garden porch and mountain air.",
+      "description": "Bring the whole family to The Amelie Villa, a cozy 3BHK homestay in the peaceful Isoti village of Pauri Garhwal. Surrounded by lush mountains and fresh air, the villa offers spacious rooms with attached bathrooms, a huge terrace and a beautiful garden with a porch to relax and enjoy nature. It's an off-beat getaway for travellers looking for silence, scenic views and a true Himalayan village experience, with lots of room for fun.",
+      "guests": null,
+      "bedrooms": 3,
+      "beds": null,
+      "baths": null,
+      "price": null,
+      "highlights": [
+        [
+          "In a peaceful Himalayan village",
+          "Set in a quiet Himalayan village in Pauri Garhwal, surrounded by mountains and fresh air."
+        ],
+        [
+          "Expansive outdoor spaces",
+          "A huge terrace, a garden with a porch, a fire pit and an outdoor dining area for enjoying the mountain setting."
+        ],
+        [
+          "Clean space with an attentive host",
+          "Guests highlight the clean, well-maintained property and a helpful, responsive host."
+        ]
+      ],
+      "amenities": [
+        "Kitchen",
+        "Free parking",
+        "Fire pit",
+        "BBQ grill",
+        "Washing machine",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Washing machine",
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Bed linen",
+            "Extra pillows and blankets",
+            "Room-darkening blinds",
+            "Iron",
+            "Clothes storage"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV",
+            "Books and reading material"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm",
+            "First aid kit"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Dedicated workspace"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Cooking basics: pots and pans, oil, salt and pepper",
+            "Wine glasses",
+            "Dining table"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Fire pit",
+            "Outdoor dining area",
+            "BBQ grill"
+          ]
+        ],
+        [
+          "Parking and facilities",
+          [
+            "Free parking on premises"
+          ]
+        ],
+        [
+          "Services",
+          [
+            "Pets allowed (assistance animals always allowed)",
+            "Self check-in",
+            "Lockbox"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Wi-Fi",
+        "Tumble dryer",
+        "Air conditioning"
+      ],
+      "mapQuery": "Isoti, Pauri Garhwal",
+      "images": [
+        "photos/the-amelie-villa/terrace-mountains.jpg",
+        "photos/the-amelie-villa/bedroom.jpg",
+        "photos/the-amelie-villa/living-room-view.jpg",
+        "photos/the-amelie-villa/garden-swing.jpg",
+        "photos/the-amelie-villa/bathroom.jpg",
+        "photos/the-amelie-villa/bedroom-2.jpg",
+        "photos/the-amelie-villa/desk.jpg",
+        "photos/the-amelie-villa/living-room.jpg",
+        "photos/the-amelie-villa/living-room-2.jpg",
+        "photos/the-amelie-villa/living-sofa.jpg",
+        "photos/the-amelie-villa/living-flowers.jpg",
+        "photos/the-amelie-villa/dining.jpg",
+        "photos/the-amelie-villa/porch-mist.jpg",
+        "photos/the-amelie-villa/terrace-work.jpg",
+        "photos/the-amelie-villa/garden-roses.jpg",
+        "photos/the-amelie-villa/villa-garden.jpg",
+        "photos/the-amelie-villa/villa-night.jpg",
+        "photos/the-amelie-villa/village-fields.jpg",
+        "photos/the-amelie-villa/hills-sunset.jpg"
+      ],
+      "imageAlts": [
+        "Rooftop terrace with a mountain view after the rain",
+        "Bedroom with a queen bed, floor lamp and work desk",
+        "Living room with doors open to the mountains",
+        "Garden swing on a stone path between marigolds",
+        "Bathroom with geyser, basin and shower",
+        "Bed with a tufted headboard and tripod lamp",
+        "Work desk with a kettle",
+        "Living room with sectional sofa, TV and cove lighting",
+        "Living room with sofa, ottomans and TV",
+        "Sectional sofa with wall art and a table lamp",
+        "Coffee table with flowers and a table runner",
+        "Six-seat wooden dining table",
+        "Porch view of clouds rolling over the valley",
+        "Working on the terrace with a mountain view",
+        "Roses in the garden with the hills behind",
+        "The villa and its garden path",
+        "The villa lit up at night",
+        "Terraced fields around Isoti village",
+        "Sunset over the Garhwal hills"
+      ],
+      "imageCats": [
+        "Terrace and garden",
+        "Bedroom",
+        "Living and dining",
+        "Terrace and garden",
+        "Bathroom",
+        "Bedroom",
+        "Bedroom",
+        "Living and dining",
+        "Living and dining",
+        "Living and dining",
+        "Living and dining",
+        "Living and dining",
+        "Terrace and garden",
+        "Terrace and garden",
+        "Terrace and garden",
+        "The villa",
+        "The villa",
+        "Around the village",
+        "Around the village"
+      ],
+      "photoCategories": [
+        "Terrace and garden",
+        "Bedroom",
+        "Living and dining",
+        "Bathroom",
+        "The villa",
+        "Around the village"
+      ],
+      "mapUrl": "https://share.google/CL8GGldzDCFyeXvVj"
+    }
+  ]
+}
