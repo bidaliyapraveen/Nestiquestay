@@ -851,6 +851,178 @@
       ]
     },
     {
+      "slug": "d1-laxman-jhula",
+      "oldSlugs": [],
+      "name": "D1 Laxman Jhula",
+      "tagline": "A 1BHK with mountain views, near Laxman Jhula",
+      "city": "rishikesh",
+      "area": "Laxman Jhula",
+      "unit": "1BHK",
+      "type": "1BHK apartment",
+      "summary": "A warm 1BHK with a mountain-view balcony, a short walk from the Ganga at Laxman Jhula.",
+      "description": "D1 is a 1BHK apartment in a building with a lift, close to the Ganga at Laxman Jhula. The balcony and rooftop look out over the hills, and the river and temples are about 100 metres away.",
+      "descriptionTitle": "What makes it a good place to stay",
+      "descriptionList": [
+        "A bedroom with a king bed, AC and TV",
+        "A living room with a cosy sofa corner",
+        "A fitted kitchen with fridge, microwave, kettle and cookware",
+        "A balcony with a view of the mountains",
+        "Rooftop views over the hills",
+        "A lift in the building",
+        "The Ganga and temples about 100 metres away"
+      ],
+      "nearby": [
+        "The Ganga and temples, about 100 metres",
+        "Laxman Jhula and its cafés and shops"
+      ],
+      "guests": null,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "livingRooms": 1,
+      "price": null,
+      "amenities": [
+        "Air conditioning",
+        "Kitchen",
+        "TV",
+        "Lift",
+        "Balcony",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Hot water (geyser)",
+            "Shower"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Wardrobe"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge",
+            "Microwave",
+            "Electric kettle",
+            "Cooking basics: pots and pans",
+            "Plates, glasses, mugs and cutlery"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Balcony with mountain view",
+            "Rooftop access"
+          ]
+        ],
+        [
+          "Building",
+          [
+            "Lift"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Washing machine",
+        "Tumble dryer",
+        "Smoke alarm",
+        "Carbon monoxide alarm",
+        "Heating"
+      ],
+      "mapQuery": "Laxman Jhula, Rishikesh",
+      "images": [
+        "photos/d1-laxman-jhula/living-evening.jpg",
+        "photos/d1-laxman-jhula/bedroom-leaf.jpg",
+        "photos/d1-laxman-jhula/kitchen.jpg",
+        "photos/d1-laxman-jhula/balcony.jpg",
+        "photos/d1-laxman-jhula/temple-ganga.jpg",
+        "photos/d1-laxman-jhula/living-day.jpg",
+        "photos/d1-laxman-jhula/living-poufs.jpg",
+        "photos/d1-laxman-jhula/living-lamp.jpg",
+        "photos/d1-laxman-jhula/bedroom-wardrobe.jpg",
+        "photos/d1-laxman-jhula/bedroom-curtains.jpg",
+        "photos/d1-laxman-jhula/bathroom.jpg",
+        "photos/d1-laxman-jhula/bathroom-2.jpg",
+        "photos/d1-laxman-jhula/kitchen-kit.jpg",
+        "photos/d1-laxman-jhula/hallway.jpg",
+        "photos/d1-laxman-jhula/rooftop.jpg",
+        "photos/d1-laxman-jhula/ganga-ghat.jpg",
+        "photos/d1-laxman-jhula/ganga-rafting.jpg",
+        "photos/d1-laxman-jhula/building.jpg",
+        "photos/d1-laxman-jhula/lift.jpg"
+      ],
+      "imageAlts": [
+        "Living room with a draped canopy over the sofa, warm cove lighting and a patterned rug",
+        "Bedroom with a king bed, AC, TV unit and sheer curtains",
+        "Kitchen with white cabinets, chimney, microwave, kettle and fridge",
+        "Balcony with a carved railing and a mountain view",
+        "Temple spires above the Ganga, about 100 metres from the home",
+        "Living room in daylight, with the hallway to the bedroom",
+        "Cushioned poufs by the glass coffee table",
+        "Living room with a floor lamp and colourful cushions",
+        "Bedroom with a large wardrobe and mountain prints",
+        "Bed with patterned cushions beside full-length curtains",
+        "Bathroom with a geyser, shower, wall-hung toilet and backlit mirror",
+        "Bathroom with a vessel basin and backlit mirror",
+        "Kitchen kit: cookware, cutlery, plates, glasses, microwave and kettle",
+        "Hallway with framed prints leading to the front door",
+        "View of the hills from the rooftop",
+        "The Ganga and Laxman Jhula area nearby",
+        "Rafting on the Ganga near Laxman Jhula",
+        "The apartment building from the street",
+        "The building lift"
+      ],
+      "imageCats": [
+        "Living room",
+        "Bedroom",
+        "Kitchen",
+        "Balcony and views",
+        "Around the home",
+        "Living room",
+        "Living room",
+        "Living room",
+        "Bedroom",
+        "Bedroom",
+        "Bathroom",
+        "Bathroom",
+        "Kitchen",
+        "Building",
+        "Balcony and views",
+        "Around the home",
+        "Around the home",
+        "Building",
+        "Building"
+      ],
+      "photoCategories": [
+        "Living room",
+        "Bedroom",
+        "Kitchen",
+        "Bathroom",
+        "Balcony and views",
+        "Building",
+        "Around the home"
+      ]
+    },
+    {
       "slug": "the-doon-square-suites",
       "oldSlugs": [
         "doon-square-572"
