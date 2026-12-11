@@ -1093,6 +1093,230 @@
       "checkout": "Before 10:00 am"
     },
     {
+      "slug": "d2-laxman-jhula",
+      "oldSlugs": [],
+      "name": "D2 Laxman Jhula",
+      "tagline": "A peaceful 1BHK with mountain views, near Laxman Jhula",
+      "city": "rishikesh",
+      "area": "Laxman Jhula",
+      "unit": "1BHK",
+      "type": "1BHK apartment",
+      "summary": "A modern 1BHK about 200 metres from Laxman Jhula, with mountain views, a lift, parking and Wi-Fi.",
+      "description": "Experience comfort, convenience and spirituality in this thoughtfully designed 1BHK apartment, just 200 metres from the iconic Laxman Jhula area. Whether you're in Rishikesh for a relaxing holiday, a spiritual retreat, an adventure getaway or remote work, it's a comfortable base with modern amenities and easy access to the city's best-known sights.",
+      "descriptionTitle": "Key features",
+      "descriptionList": [
+        "Comfortable, well-maintained 1BHK apartment",
+        "Beautiful mountain views from the balcony and rooftop",
+        "Lift in the building",
+        "Dedicated parking",
+        "Wi-Fi for remote work and streaming",
+        "Popular cafés, restaurants and bakeries within walking distance",
+        "Easy access to local markets and shops",
+        "Close to temples, ashrams and yoga centres",
+        "Convenient access to the Ganga and riverside spots"
+      ],
+      "nearby": [
+        [
+          "Laxman Jhula",
+          "About 200 metres, the iconic bridge over the Ganga"
+        ],
+        [
+          "Trayambakeshwar Temple (Tera Manzil)",
+          "Multi-storey temple overlooking the Ganga"
+        ],
+        [
+          "Ram Jhula",
+          "Suspension bridge with ashrams and temples around it"
+        ],
+        [
+          "Parmarth Niketan",
+          "Ashram known for yoga, meditation and the evening Ganga aarti"
+        ],
+        [
+          "The Beatles Ashram",
+          "Meditation spaces and colourful art walls"
+        ],
+        [
+          "Neer Garh Waterfall",
+          "A green, scenic outing"
+        ],
+        [
+          "Cafés nearby",
+          "Ganga View Cafe, Karwaan Cafe, The Arches Cafe & Bakery, Shivani's Cafe"
+        ],
+        [
+          "Local markets",
+          "Rudraksha malas, yoga wear, handicrafts, herbal products and souvenirs around Laxman Jhula and Tapovan"
+        ]
+      ],
+      "guests": 3,
+      "bedrooms": 1,
+      "beds": null,
+      "baths": 1,
+      "livingRooms": 1,
+      "price": null,
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Kitchen",
+        "TV",
+        "Lift",
+        "Free parking",
+        "Hot water (geyser)"
+      ],
+      "amenityGroups": [
+        [
+          "Bathroom",
+          [
+            "Shampoo",
+            "Hot water (geyser)"
+          ]
+        ],
+        [
+          "Bedroom and laundry",
+          [
+            "Essentials: towels, bed sheets, soap and toilet paper",
+            "Hangers",
+            "Iron"
+          ]
+        ],
+        [
+          "Entertainment",
+          [
+            "TV"
+          ]
+        ],
+        [
+          "Heating and cooling",
+          [
+            "Air conditioning"
+          ]
+        ],
+        [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi"
+          ]
+        ],
+        [
+          "Kitchen and dining",
+          [
+            "Kitchen where you can cook your own meals",
+            "Fridge",
+            "Cooking basics: pots and pans, oil, salt and pepper",
+            "Coffee maker",
+            "Microwave and electric kettle"
+          ]
+        ],
+        [
+          "Parking and building",
+          [
+            "Dedicated parking",
+            "Lift"
+          ]
+        ],
+        [
+          "Outdoor",
+          [
+            "Balcony with mountain view",
+            "Rooftop access"
+          ]
+        ]
+      ],
+      "notIncluded": [
+        "Exterior security cameras on property",
+        "Washing machine",
+        "Tumble dryer",
+        "Heating"
+      ],
+      "mapQuery": "Laxman Jhula, Rishikesh",
+      "images": [
+        "photos/d2-laxman-jhula/living-lamp.jpg",
+        "photos/d2-laxman-jhula/bedroom.jpg",
+        "photos/d2-laxman-jhula/kitchen.jpg",
+        "photos/d2-laxman-jhula/balcony.jpg",
+        "photos/d2-laxman-jhula/ganga.jpg",
+        "photos/d2-laxman-jhula/living-evening.jpg",
+        "photos/d2-laxman-jhula/living-day.jpg",
+        "photos/d2-laxman-jhula/bedroom-tv.jpg",
+        "photos/d2-laxman-jhula/bedroom-headboard.jpg",
+        "photos/d2-laxman-jhula/bathroom.jpg",
+        "photos/d2-laxman-jhula/hallway.jpg",
+        "photos/d2-laxman-jhula/rooftop.jpg",
+        "photos/d2-laxman-jhula/parking.jpg"
+      ],
+      "imageAlts": [
+        "Living room with a draped canopy, colourful cushions and a floor lamp",
+        "Bedroom with a king bed, AC, TV unit and sheer curtains",
+        "Kitchen with white cabinets, chimney, microwave, kettle and fridge",
+        "Balcony with a carved railing and a mountain view",
+        "The Ganga and Laxman Jhula area nearby",
+        "Living room in the evening with candles and cushioned poufs",
+        "Living room in daylight, with the hallway to the bedroom",
+        "Bedroom with AC, wall-mounted TV and full-length curtains",
+        "Upholstered headboard with colourful cushions",
+        "Bathroom with a geyser, shower, wall-hung toilet and backlit mirror",
+        "Hallway with framed prints leading to the front door",
+        "View of the hills from the rooftop",
+        "Covered parking in the building"
+      ],
+      "imageCats": [
+        "Living room",
+        "Bedroom",
+        "Kitchen",
+        "Balcony and views",
+        "Around the home",
+        "Living room",
+        "Living room",
+        "Bedroom",
+        "Bedroom",
+        "Bathroom",
+        "Building",
+        "Balcony and views",
+        "Building"
+      ],
+      "photoCategories": [
+        "Living room",
+        "Bedroom",
+        "Kitchen",
+        "Bathroom",
+        "Balcony and views",
+        "Building",
+        "Around the home"
+      ],
+      "highlights": [
+        [
+          "Near Laxman Jhula",
+          "Laxman Jhula is about a 200-metre walk away, near cafés, temples and the Ganga."
+        ],
+        [
+          "Mountain-view apartment",
+          "Mountain views bring a scenic backdrop to this modern apartment."
+        ],
+        [
+          "Rishikesh's spiritual and river life",
+          "Yoga ashrams and Ganga aarti, with river rafting and suspension bridges close by."
+        ]
+      ],
+      "perfectFor": [
+        "Couples",
+        "Families",
+        "Solo travellers",
+        "Remote workers and workcations",
+        "Yoga and spiritual travellers",
+        "Nature lovers and adventure seekers"
+      ],
+      "checkin": "After 1:00 pm",
+      "checkout": "Before 10:00 am"
+    },
+    {
       "slug": "the-doon-square-suites",
       "oldSlugs": [
         "doon-square-572"
