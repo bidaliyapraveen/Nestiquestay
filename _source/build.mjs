@@ -234,7 +234,7 @@ ${faqHtml}`,
 data.stays.forEach((s) => {
   const others = data.stays.filter((o) => o.slug !== s.slug && o.city === s.city)
     .concat(data.stays.filter((o) => o.city !== s.city)).slice(0, 3);
-  const facts = [['Layout', s.type.replace(' apartment', '')], ...(s.type.startsWith('Studio') ? [] : [['Bedrooms', val(s.bedrooms)]]), ...(s.livingRooms ? [['Living room', s.livingRooms]] : []), ['Bathrooms', val(s.baths)], ['Guests', val(s.guests)]].slice(0, 4);
+  const facts = [['Layout', s.type.replace(' apartment', '')], ...(s.type.startsWith('Studio') ? [] : [['Bedrooms', val(s.bedrooms)]]), ...(s.livingRooms ? [['Living room', s.livingRooms]] : []), ['Bathrooms', val(s.baths)], ['Guests', val(s.guests)]].filter((f, _, all) => !(all.length > 4 && s.guests && f[0] === 'Living room')).slice(0, 4);
   const map = s.mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.mapQuery)}`;
   const slots = Math.max(5, s.images.length);
   const galleryItems = (s.images.length > 0 && s.images.length < 5 ? [0] : [0, 1, 2, 3, 4]).map((i) => `
