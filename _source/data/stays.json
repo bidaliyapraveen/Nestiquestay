@@ -854,26 +854,58 @@
       "slug": "d1-laxman-jhula",
       "oldSlugs": [],
       "name": "D1 Laxman Jhula",
-      "tagline": "A 1BHK with mountain views, near Laxman Jhula",
+      "tagline": "A peaceful 1BHK with mountain views, near Laxman Jhula",
       "city": "rishikesh",
       "area": "Laxman Jhula",
       "unit": "1BHK",
       "type": "1BHK apartment",
-      "summary": "A warm 1BHK with a mountain-view balcony, a short walk from the Ganga at Laxman Jhula.",
-      "description": "D1 is a 1BHK apartment in a building with a lift, close to the Ganga at Laxman Jhula. The balcony and rooftop look out over the hills, and the river and temples are about 100 metres away.",
-      "descriptionTitle": "What makes it a good place to stay",
+      "summary": "A modern 1BHK about 200 metres from Laxman Jhula, with mountain views, a lift, parking and Wi-Fi.",
+      "description": "Experience comfort, convenience and spirituality in this thoughtfully designed 1BHK apartment, just 200 metres from the iconic Laxman Jhula area. Whether you're in Rishikesh for a relaxing holiday, a spiritual retreat, an adventure getaway or remote work, it's a comfortable base with modern amenities and easy access to the city's best-known sights.",
+      "descriptionTitle": "Key features",
       "descriptionList": [
-        "A bedroom with a king bed, AC and TV",
-        "A living room with a cosy sofa corner",
-        "A fitted kitchen with fridge, microwave, kettle and cookware",
-        "A balcony with a view of the mountains",
-        "Rooftop views over the hills",
-        "A lift in the building",
-        "The Ganga and temples about 100 metres away"
+        "Comfortable, well-maintained 1BHK apartment",
+        "Beautiful mountain views from the balcony and rooftop",
+        "Lift in the building",
+        "Dedicated parking",
+        "Wi-Fi for remote work and streaming",
+        "Popular cafés, restaurants and bakeries within walking distance",
+        "Easy access to local markets and shops",
+        "Close to temples, ashrams and yoga centres",
+        "Convenient access to the Ganga and riverside spots"
       ],
       "nearby": [
-        "The Ganga and temples, about 100 metres",
-        "Laxman Jhula and its cafés and shops"
+        [
+          "Laxman Jhula",
+          "About 200 metres, the iconic bridge over the Ganga"
+        ],
+        [
+          "Trayambakeshwar Temple (Tera Manzil)",
+          "Multi-storey temple overlooking the Ganga"
+        ],
+        [
+          "Ram Jhula",
+          "Suspension bridge with ashrams and temples around it"
+        ],
+        [
+          "Parmarth Niketan",
+          "Ashram known for yoga, meditation and the evening Ganga aarti"
+        ],
+        [
+          "The Beatles Ashram",
+          "Meditation spaces and colourful art walls"
+        ],
+        [
+          "Neer Garh Waterfall",
+          "A green, scenic outing"
+        ],
+        [
+          "Cafés nearby",
+          "Ganga View Cafe, Karwaan Cafe, The Arches Cafe & Bakery, Shivani's Cafe"
+        ],
+        [
+          "Local markets",
+          "Rudraksha malas, yoga wear, handicrafts, herbal products and souvenirs around Laxman Jhula and Tapovan"
+        ]
       ],
       "guests": null,
       "bedrooms": 1,
@@ -882,26 +914,28 @@
       "livingRooms": 1,
       "price": null,
       "amenities": [
+        "Wi-Fi",
         "Air conditioning",
         "Kitchen",
         "TV",
         "Lift",
-        "Balcony",
+        "Free parking",
         "Hot water (geyser)"
       ],
       "amenityGroups": [
         [
           "Bathroom",
           [
-            "Hot water (geyser)",
-            "Shower"
+            "Shampoo",
+            "Hot water (geyser)"
           ]
         ],
         [
           "Bedroom and laundry",
           [
             "Essentials: towels, bed sheets, soap and toilet paper",
-            "Wardrobe"
+            "Hangers",
+            "Iron"
           ]
         ],
         [
@@ -917,14 +951,33 @@
           ]
         ],
         [
+          "Home safety",
+          [
+            "Smoke alarm",
+            "Carbon monoxide alarm"
+          ]
+        ],
+        [
+          "Internet and office",
+          [
+            "Wi-Fi"
+          ]
+        ],
+        [
           "Kitchen and dining",
           [
             "Kitchen where you can cook your own meals",
             "Fridge",
-            "Microwave",
-            "Electric kettle",
-            "Cooking basics: pots and pans",
-            "Plates, glasses, mugs and cutlery"
+            "Cooking basics: pots and pans, oil, salt and pepper",
+            "Coffee maker",
+            "Microwave and electric kettle"
+          ]
+        ],
+        [
+          "Parking and building",
+          [
+            "Dedicated parking",
+            "Lift"
           ]
         ],
         [
@@ -933,19 +986,12 @@
             "Balcony with mountain view",
             "Rooftop access"
           ]
-        ],
-        [
-          "Building",
-          [
-            "Lift"
-          ]
         ]
       ],
       "notIncluded": [
+        "Exterior security cameras on property",
         "Washing machine",
         "Tumble dryer",
-        "Smoke alarm",
-        "Carbon monoxide alarm",
         "Heating"
       ],
       "mapQuery": "Laxman Jhula, Rishikesh",
@@ -961,13 +1007,13 @@
         "photos/d1-laxman-jhula/bedroom-wardrobe.jpg",
         "photos/d1-laxman-jhula/bedroom-curtains.jpg",
         "photos/d1-laxman-jhula/bathroom.jpg",
-        "photos/d1-laxman-jhula/bathroom-2.jpg",
         "photos/d1-laxman-jhula/kitchen-kit.jpg",
         "photos/d1-laxman-jhula/hallway.jpg",
         "photos/d1-laxman-jhula/rooftop.jpg",
         "photos/d1-laxman-jhula/ganga-ghat.jpg",
         "photos/d1-laxman-jhula/ganga-rafting.jpg",
         "photos/d1-laxman-jhula/building.jpg",
+        "photos/d1-laxman-jhula/parking.jpg",
         "photos/d1-laxman-jhula/lift.jpg"
       ],
       "imageAlts": [
@@ -975,20 +1021,20 @@
         "Bedroom with a king bed, AC, TV unit and sheer curtains",
         "Kitchen with white cabinets, chimney, microwave, kettle and fridge",
         "Balcony with a carved railing and a mountain view",
-        "Temple spires above the Ganga, about 100 metres from the home",
+        "Temple spires above the Ganga, near the home",
         "Living room in daylight, with the hallway to the bedroom",
         "Cushioned poufs by the glass coffee table",
         "Living room with a floor lamp and colourful cushions",
         "Bedroom with a large wardrobe and mountain prints",
         "Bed with patterned cushions beside full-length curtains",
         "Bathroom with a geyser, shower, wall-hung toilet and backlit mirror",
-        "Bathroom with a vessel basin and backlit mirror",
         "Kitchen kit: cookware, cutlery, plates, glasses, microwave and kettle",
         "Hallway with framed prints leading to the front door",
         "View of the hills from the rooftop",
         "The Ganga and Laxman Jhula area nearby",
         "Rafting on the Ganga near Laxman Jhula",
         "The apartment building from the street",
+        "Covered parking in the building",
         "The building lift"
       ],
       "imageCats": [
@@ -1003,12 +1049,12 @@
         "Bedroom",
         "Bedroom",
         "Bathroom",
-        "Bathroom",
         "Kitchen",
         "Building",
         "Balcony and views",
         "Around the home",
         "Around the home",
+        "Building",
         "Building",
         "Building"
       ],
@@ -1020,7 +1066,31 @@
         "Balcony and views",
         "Building",
         "Around the home"
-      ]
+      ],
+      "highlights": [
+        [
+          "Near Laxman Jhula",
+          "Laxman Jhula is about a 200-metre walk away, near cafés, temples and the Ganga."
+        ],
+        [
+          "Mountain-view apartment",
+          "Mountain views bring a scenic backdrop to this modern apartment."
+        ],
+        [
+          "Rishikesh's spiritual and river life",
+          "Yoga ashrams and Ganga aarti, with river rafting and suspension bridges close by."
+        ]
+      ],
+      "perfectFor": [
+        "Couples",
+        "Families",
+        "Solo travellers",
+        "Remote workers and workcations",
+        "Yoga and spiritual travellers",
+        "Nature lovers and adventure seekers"
+      ],
+      "checkin": "After 1:00 pm",
+      "checkout": "Before 10:00 am"
     },
     {
       "slug": "the-doon-square-suites",
