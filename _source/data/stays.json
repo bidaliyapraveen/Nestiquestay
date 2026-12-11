@@ -996,8 +996,8 @@
       ],
       "mapQuery": "Laxman Jhula, Rishikesh",
       "images": [
-        "photos/d1-laxman-jhula/living-evening.jpg",
         "photos/d1-laxman-jhula/bedroom-leaf.jpg",
+        "photos/d1-laxman-jhula/living-evening.jpg",
         "photos/d1-laxman-jhula/kitchen.jpg",
         "photos/d1-laxman-jhula/balcony.jpg",
         "photos/d1-laxman-jhula/temple-ganga.jpg",
@@ -1017,8 +1017,8 @@
         "photos/d1-laxman-jhula/lift.jpg"
       ],
       "imageAlts": [
-        "Living room with a draped canopy over the sofa, warm cove lighting and a patterned rug",
         "Bedroom with a king bed, AC, TV unit and sheer curtains",
+        "Living room with a draped canopy over the sofa, warm cove lighting and a patterned rug",
         "Kitchen with white cabinets, chimney, microwave, kettle and fridge",
         "Balcony with a carved railing and a mountain view",
         "Temple spires above the Ganga, near the home",
@@ -1038,8 +1038,8 @@
         "The building lift"
       ],
       "imageCats": [
-        "Living room",
         "Bedroom",
+        "Living room",
         "Kitchen",
         "Balcony and views",
         "Around the home",
@@ -1059,8 +1059,8 @@
         "Building"
       ],
       "photoCategories": [
-        "Living room",
         "Bedroom",
+        "Living room",
         "Kitchen",
         "Bathroom",
         "Balcony and views",
